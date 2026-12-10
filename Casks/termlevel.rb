@@ -24,7 +24,7 @@ cask "termlevel" do
 
   caveats <<~EOS
     Termlevel is currently ad-hoc signed and not yet Apple notarized.
-    Install with `--no-quarantine`, or clear the quarantine attribute after installation:
+    Clear the Gatekeeper quarantine attribute after installation:
       xattr -dr com.apple.quarantine "#{appdir}/Termlevel.app"
   EOS
 end
