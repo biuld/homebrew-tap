@@ -14,19 +14,17 @@ cask "termlevel" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :sonoma"
   depends_on arch: :arm64
+  depends_on macos: :sonoma
 
   app "Termlevel.app"
   binary "#{appdir}/Termlevel.app/Contents/MacOS/termleveld"
+
+  zap trash: "~/Library/Application Support/app.termlevel.desktop"
 
   caveats <<~EOS
     Termlevel is currently ad-hoc signed and not yet Apple notarized.
     Install with `--no-quarantine`, or clear the quarantine attribute after installation:
       xattr -dr com.apple.quarantine "#{appdir}/Termlevel.app"
   EOS
-
-  zap trash: [
-    "~/Library/Application Support/app.termlevel.desktop",
-  ]
 end
