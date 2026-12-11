@@ -1,6 +1,6 @@
 # Homebrew Tap for Termlevel
 
-Official Homebrew tap for [Termlevel](https://github.com/biuld/termlevel) (latest synced release: `v0.2.1`).
+Official Homebrew tap for [Termlevel](https://github.com/biuld/termlevel) (latest synced release: `v0.2.2`).
 
 ## Install Termlevel (macOS Apple Silicon)
 
