@@ -1,8 +1,8 @@
 cask "termlevel" do
   arch arm: "arm64"
 
-  version "0.2.2"
-  sha256 "1cae255b891e433a85e8cce66794ea36fc8ebf45d5e5fa9286d43ea558dfc0bd"
+  version "0.2.3"
+  sha256 "af9545d5890efb19804de6e5c9894f8f97301b1487f6c25582767c8a5bfa2228"
 
   url "https://github.com/biuld/termlevel/releases/download/v#{version}/Termlevel-#{version}-macos-#{arch}.dmg"
   name "Termlevel"

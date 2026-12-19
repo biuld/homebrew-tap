@@ -1,6 +1,6 @@
 # Homebrew Tap for Termlevel
 
-Official Homebrew tap for [Termlevel](https://github.com/biuld/termlevel) (latest synced release: `v0.2.2`).
+Official Homebrew tap for [Termlevel](https://github.com/biuld/termlevel) (latest synced release: `v0.2.3`).
 
 ## Install Termlevel (macOS Apple Silicon)
 
@@ -27,4 +27,11 @@ For headless Macs or Linux servers (`x86_64` / `arm64`) that you want to connect
 ```sh
 brew install biuld/tap/termleveld
 termleveld service install
+```
+
+Upgrade later (preserves host identity and authorized clients):
+
+```sh
+brew upgrade termleveld
+termleveld service restart
 ```
