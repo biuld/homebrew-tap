@@ -1,25 +1,25 @@
 class Termleveld < Formula
   desc "Persistent gRPC terminal multiplexer and remote host daemon for Termlevel"
   homepage "https://github.com/biuld/termlevel"
-  version "0.3.2"
+  version "0.3.3"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/biuld/termlevel/releases/download/v#{version}/termleveld-#{version}-macos-arm64.tar.gz"
-      sha256 "241d4b8e0b960c12904ef2ffd892cdc3f2f76dca14ce967666d2f85e6294bef8"
+      sha256 "d11814ffa13bd04bccf508416583b2771fabab62bd6c9f79d4b85fc98a3cfd0e"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/biuld/termlevel/releases/download/v#{version}/termleveld-#{version}-linux-x86_64.tar.gz"
-      sha256 "4ebb2c39dbf14ebe1236542c576ba5561af6845da6938e3dbdd3a2a6097d8bfe"
+      sha256 "36c6a9b3ca57d393c0ad006e8d638c6624b10106747d7cf3293907337033b38d"
     end
 
     on_arm do
       url "https://github.com/biuld/termlevel/releases/download/v#{version}/termleveld-#{version}-linux-aarch64.tar.gz"
-      sha256 "f0739c4be8713a9baa2441203d46aab6f111c3f7e00c6ac28dfe404723579941"
+      sha256 "01b2b46b55c33d1d22cfccf5cbee08fe851d6a8e6c7bd9edc59d44cfdb65c1f7"
     end
   end
 
